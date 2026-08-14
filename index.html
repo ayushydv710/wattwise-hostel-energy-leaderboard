@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="WattWise — a gamified hostel energy leaderboard." />
+    <title>WattWise | Hostel Energy League</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="WattWise home"><span class="brand-mark">W</span><span>WattWise</span></a>
+      <nav><a href="#leaderboard">Leaderboard</a><a href="#insights">Insights</a><a href="#rewards">Rewards</a></nav>
+      <button class="profile-button" aria-label="Open profile"><span>AK</span><i></i></button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span>HOSTEL ENERGY LEAGUE · AUGUST 2026</p><h1>Small choices.<br><em>Real impact.</em></h1><p class="hero-text">Make your room count. Track energy, climb the league, and turn sustainable habits into campus rewards.</p><div class="hero-actions"><a class="button primary" href="#leaderboard">View leaderboard <span>→</span></a><button class="button ghost" id="pledgeButton">Take the pledge</button></div><div class="hero-proof"><div class="face-stack"><span class="face one">SK</span><span class="face two">AJ</span><span class="face three">RM</span></div><span>1,248 students are already saving energy</span></div></div>
+        <aside class="impact-card"><div class="impact-top"><span class="pulse"></span><span>LIVE CAMPUS IMPACT</span><span class="live">NOW</span></div><div class="impact-value"><strong id="savedValue">1,842</strong><span>kWh saved this month</span></div><div class="impact-chart" aria-label="Weekly energy savings chart"><span style="height:35%"></span><span style="height:48%"></span><span style="height:40%"></span><span style="height:62%"></span><span style="height:54%"></span><span style="height:78%"></span><span style="height:92%"></span></div><div class="impact-foot"><span>vs. July</span><strong>↑ 18.4%</strong></div></aside>
+      </section>
+
+      <section class="stat-row" aria-label="Campus summary"><article><span class="stat-icon">⚡</span><div><strong>24,680 <small>kWh</small></strong><span>campus consumption</span></div></article><article><span class="stat-icon mint">♧</span><div><strong>3.8 <small>tCO₂</small></strong><span>emissions avoided</span></div></article><article><span class="stat-icon blue">⌂</span><div><strong>1,248</strong><span>students participating</span></div></article><article><span class="stat-icon yellow">★</span><div><strong>₹18,420</strong><span>rewards unlocked</span></div></article></section>
+
+      <section class="content-grid">
+        <section class="leaderboard" id="leaderboard"><div class="section-heading"><div><p class="eyebrow">THE RANKINGS</p><h2>Hostel leaderboard</h2></div><div class="tabs" role="tablist"><button class="active" data-period="This week">This week</button><button data-period="This month">This month</button></div></div>
+          <div class="podium"><article class="podium-card second"><div class="medal">2</div><div class="avatar rose">RM</div><strong>Rosewood Hall</strong><span>81.4 eco score</span><b>1,184 pts</b></article><article class="podium-card first"><div class="crown">♛</div><div class="medal">1</div><div class="avatar green">AH</div><strong>Aravali House</strong><span>92.8 eco score</span><b>1,426 pts</b></article><article class="podium-card third"><div class="medal">3</div><div class="avatar orange">NH</div><strong>Nilgiri House</strong><span>76.9 eco score</span><b>1,008 pts</b></article></div>
+          <div class="rank-list" id="rankList"></div>
+        </section>
+
+        <aside class="side-panel" id="insights"><section class="your-impact"><p class="eyebrow">YOUR ROOM · B-204</p><h2>You’re making a difference.</h2><div class="score-ring"><div><strong>84</strong><span>eco score</span></div></div><div class="score-meta"><span>Campus average <b>71</b></span><span class="up">↑ 12 points</span></div><div class="progress"><i style="width:84%"></i></div><p class="tip">Just 6 more points to enter the top 10% of rooms.</p></section>
+          <section class="challenge" id="rewards"><div class="challenge-glow"></div><div class="challenge-icon">☀</div><div><p class="eyebrow">ACTIVE CHALLENGE</p><h3>Sunset Switch-Off</h3><p>Keep your room below 1.2 kWh tonight and earn a bonus.</p></div><div class="challenge-bottom"><span><b id="challengeProgress">3</b> / 5 nights completed</span><button id="logButton">Log today</button></div></section>
+        </aside>
+      </section>
+
+      <section class="tips"><div><p class="eyebrow">WATTWISE TIPS</p><h2>Easy wins for your room</h2></div><div class="tip-cards"><article><span>☼</span><h3>Let daylight in</h3><p>Use natural light for two hours to save up to 0.3 kWh.</p></article><article><span>◌</span><h3>Unplug the idle</h3><p>Chargers and appliances draw power even when unused.</p></article><article><span>❄</span><h3>Set AC to 24°C</h3><p>The sweet spot for comfort and lower consumption.</p></article></div></section>
+    </main>
+    <footer><span>WattWise · Built for a brighter campus</span><span>Data refreshes every 15 minutes</span></footer>
+    <div class="toast" id="toast" role="status"></div><script src="app.js"></script>
+  </body>
+</html>
